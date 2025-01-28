@@ -2,6 +2,8 @@
 
 This Numerical Analysis Methods project fits multiple linear regression to medical insurance charges and compares gradient descent with two Newton updates. The [notebook](insurance-regression.ipynb) contains the implementation, exploratory analysis, convergence plots, and test results.
 
+The [project brief (PDF)](numerical-analysis-project-brief.pdf) covers the assignment requirements in English.
+
 **Numerical Analysis Methods · 1st Semester 2024–25 · Dr. Somayeh Sohrabi**
 
 This is a reconstructed and completed archive of the coursework. The Git snapshot uses the timestamp of the last surviving coursework notebook as its archival date.

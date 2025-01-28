@@ -1,0 +1,7 @@
+# Publish only the files needed to read and rerun the coursework.
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/DataSet.csv
+!/insurance-regression.ipynb

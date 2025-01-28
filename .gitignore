@@ -6,3 +6,8 @@
 !/DataSet.csv
 !/insurance-regression.ipynb
 !/numerical-analysis-project-brief.pdf
+!/figures/
+/figures/*
+!/figures/training-loss.png
+!/figures/coefficient-paths.png
+!/figures/predicted-vs-observed.png
